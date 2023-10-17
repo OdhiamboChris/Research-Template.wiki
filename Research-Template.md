@@ -1,4 +1,4 @@
-# Draft Web Design Standards Research Plan: DATE
+# Draft Akvo Design Standard Research Plan: DATE
 
 ## Introduction
 
